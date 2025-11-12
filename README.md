@@ -1,5 +1,8 @@
 # 🌸 DailyBloom - Habit Tracker & Wellness App
 
+Y2 S2 UNIVERSITY PROJECT
+
+
 <div align="center">
 
 ![DailyBloom](https://img.shields.io/badge/DailyBloom-v1.0-blue?style=for-the-badge)
